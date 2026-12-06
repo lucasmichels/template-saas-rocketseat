@@ -30,7 +30,7 @@ export default async function Dashboard() { //async para esperar
                 </form>
             )
         }
-        <Link href="/pagamentos"> Pagamentos </Link>
+            <Link href="/pagamentos"> Pagamentos </Link>
         </div>
     )
 }

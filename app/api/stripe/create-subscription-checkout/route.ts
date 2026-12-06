@@ -37,10 +37,9 @@ export async function POST(req: NextRequest) {
             payment_method_types: ["card"],
             success_url: `${req.headers.get("origin")}/success`,
             cancel_url: `${req.headers.get("origin")}/`,
-            metadata: {
-                customer: customerId,
-            },
-        });
+            metadata, 
+            customer: customerId,
+            });
 
         if (!session.url) {
             return NextResponse.json({ error: "Session URL not found" }, { status: 500 });
